@@ -21,3 +21,8 @@
 # Erro ao criar usuários
 - [x] Identificar recusa de senha fraca nos registros e explicar o motivo no cadastro, login/cadastro e recuperação.
 - [x] Verificar a mensagem com cadastro autenticado e testar sem desativar a proteção; senha recusada corretamente e sessão do administrador preservada.
+
+# PDF completo do projeto
+- [x] Levantar funcionalidades, regras, arquitetura, permissões e estado atual do sistema.
+- [x] Capturar as telas atuais e montar a documentação completa com melhorias priorizadas; dados de identificação substituídos por exemplos.
+- [x] Revisar visualmente todas as 29 páginas, ampliar o relatório de exemplo e validar os 15 testes; nova versão em PDF entregue.
